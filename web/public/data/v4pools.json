@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:09:48.508Z",
+  "updatedAt": "2026-12-30T20:17:47.366Z",
   "source": "https://api.robinhood.com/rhj/assets",
   "pools": [
     {
@@ -54,6 +54,34 @@
     {
       "currency0": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
       "currency1": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "fee": 10000,
+      "tickSpacing": 200,
+      "hooks": "0x0000000000000000000000000000000000000000"
+    },
+    {
+      "currency0": "0x0000000000000000000000000000000000000000",
+      "currency1": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+      "fee": 100,
+      "tickSpacing": 1,
+      "hooks": "0x0000000000000000000000000000000000000000"
+    },
+    {
+      "currency0": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "currency1": "0xF0C4BF4C582cb3836e98394b1d4e7B7281101bE8",
+      "fee": 100,
+      "tickSpacing": 1,
+      "hooks": "0x0000000000000000000000000000000000000000"
+    },
+    {
+      "currency0": "0x47F93d52cBeC7C6D2CfC080e154002370a60dAEA",
+      "currency1": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "fee": 10000,
+      "tickSpacing": 200,
+      "hooks": "0x0000000000000000000000000000000000000000"
+    },
+    {
+      "currency0": "0x0000000000000000000000000000000000000000",
+      "currency1": "0x47F93d52cBeC7C6D2CfC080e154002370a60dAEA",
       "fee": 10000,
       "tickSpacing": 200,
       "hooks": "0x0000000000000000000000000000000000000000"
